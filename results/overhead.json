@@ -1,0 +1,959 @@
+{
+ "E0 뺌": {
+  "기존 148개": {
+   "macro_f1": 0.687,
+   "acc": 0.674,
+   "fooled": 0.144,
+   "reverse": 0.266,
+   "f1": {
+    "dribble": 0.802,
+    "pass": 0.603,
+    "shot": 0.741,
+    "shotfake": 0.603
+   },
+   "cm_mean": [
+    [
+     22.6,
+     3.1,
+     0.0,
+     2.3
+    ],
+    [
+     3.2,
+     20.0,
+     0.4,
+     10.4
+    ],
+    [
+     0.0,
+     1.2,
+     26.7,
+     10.1
+    ],
+    [
+     2.6,
+     8.0,
+     6.9,
+     30.5
+    ]
+   ]
+  },
+  "오버헤드 14개를 무엇이라 답했나 (시드 평균)": {
+   "shot": 12.6,
+   "shotfake": 1.4
+  },
+  "오버헤드 예측": {
+   "overhead_1": [
+    "shot",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_2": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_3": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_4": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_5": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_6": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_7": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_8": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_9": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_10": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_11": [
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot"
+   ],
+   "overhead_12": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_13": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot"
+   ],
+   "overhead_14": [
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot"
+   ]
+  }
+ },
+ "E0 넣음": {
+  "기존 148개": {
+   "macro_f1": 0.672,
+   "acc": 0.66,
+   "fooled": 0.144,
+   "reverse": 0.142,
+   "f1": {
+    "dribble": 0.774,
+    "pass": 0.555,
+    "shot": 0.747,
+    "shotfake": 0.611
+   },
+   "cm_mean": [
+    [
+     21.0,
+     4.9,
+     0.0,
+     2.1
+    ],
+    [
+     3.0,
+     21.0,
+     0.1,
+     9.9
+    ],
+    [
+     0.0,
+     5.7,
+     26.9,
+     5.4
+    ],
+    [
+     2.3,
+     10.0,
+     6.9,
+     28.8
+    ]
+   ]
+  },
+  "오버헤드 14개를 무엇이라 답했나 (시드 평균)": {
+   "shot": 5.1,
+   "pass": 7.7,
+   "shotfake": 1.2
+  },
+  "오버헤드 예측": {
+   "overhead_1": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_2": [
+    "pass",
+    "shot",
+    "shot",
+    "shot",
+    "pass",
+    "shot",
+    "shot",
+    "pass",
+    "shot",
+    "shot"
+   ],
+   "overhead_3": [
+    "pass",
+    "shot",
+    "shot",
+    "shot",
+    "pass",
+    "shot",
+    "shot",
+    "pass",
+    "shot",
+    "shot"
+   ],
+   "overhead_4": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_5": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_6": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_7": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_8": [
+    "pass",
+    "pass",
+    "pass",
+    "shot",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_9": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_10": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_11": [
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shot",
+    "pass",
+    "shot",
+    "pass",
+    "shotfake"
+   ],
+   "overhead_12": [
+    "pass",
+    "shot",
+    "pass",
+    "shot",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_13": [
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_14": [
+    "pass",
+    "shotfake",
+    "pass",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shot",
+    "shotfake"
+   ]
+  },
+  "전체 162개": {
+   "macro_f1": 0.666,
+   "acc": 0.651,
+   "fooled": 0.144,
+   "reverse": 0.142,
+   "f1": {
+    "dribble": 0.774,
+    "pass": 0.589,
+    "shot": 0.697,
+    "shotfake": 0.604
+   },
+   "cm_mean": [
+    [
+     21.0,
+     4.9,
+     0.0,
+     2.1
+    ],
+    [
+     3.0,
+     28.7,
+     5.2,
+     11.1
+    ],
+    [
+     0.0,
+     5.7,
+     26.9,
+     5.4
+    ],
+    [
+     2.3,
+     10.0,
+     6.9,
+     28.8
+    ]
+   ]
+  }
+ },
+ "E6 뺌": {
+  "기존 148개": {
+   "macro_f1": 0.848,
+   "acc": 0.841,
+   "fooled": 0.071,
+   "reverse": 0.105,
+   "f1": {
+    "dribble": 0.941,
+    "pass": 0.761,
+    "shot": 0.896,
+    "shotfake": 0.792
+   },
+   "cm_mean": [
+    [
+     27.0,
+     0.4,
+     0.0,
+     0.6
+    ],
+    [
+     1.5,
+     23.3,
+     0.2,
+     9.0
+    ],
+    [
+     0.0,
+     0.2,
+     33.8,
+     4.0
+    ],
+    [
+     0.9,
+     3.3,
+     3.4,
+     40.4
+    ]
+   ]
+  },
+  "오버헤드 14개를 무엇이라 답했나 (시드 평균)": {
+   "shotfake": 3.7,
+   "shot": 10.1,
+   "pass": 0.2
+  },
+  "오버헤드 예측": {
+   "overhead_1": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake"
+   ],
+   "overhead_2": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_3": [
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_4": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_5": [
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_6": [
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_7": [
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "pass",
+    "pass",
+    "shot",
+    "shotfake",
+    "shot"
+   ],
+   "overhead_8": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_9": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_10": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_11": [
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_12": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_13": [
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_14": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ]
+  }
+ },
+ "E6 넣음": {
+  "기존 148개": {
+   "macro_f1": 0.822,
+   "acc": 0.815,
+   "fooled": 0.048,
+   "reverse": 0.063,
+   "f1": {
+    "dribble": 0.942,
+    "pass": 0.704,
+    "shot": 0.847,
+    "shotfake": 0.797
+   },
+   "cm_mean": [
+    [
+     26.5,
+     0.3,
+     0.5,
+     0.7
+    ],
+    [
+     0.8,
+     24.6,
+     0.3,
+     8.3
+    ],
+    [
+     0.2,
+     5.2,
+     30.2,
+     2.4
+    ],
+    [
+     0.7,
+     5.7,
+     2.3,
+     39.3
+    ]
+   ]
+  },
+  "오버헤드 14개를 무엇이라 답했나 (시드 평균)": {
+   "shotfake": 2.1,
+   "pass": 7.8,
+   "shot": 4.1
+  },
+  "오버헤드 예측": {
+   "overhead_1": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shotfake"
+   ],
+   "overhead_2": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_3": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_4": [
+    "shot",
+    "shot",
+    "pass",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_5": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_6": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_7": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "overhead_8": [
+    "shot",
+    "shotfake",
+    "pass",
+    "shot",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "overhead_9": [
+    "shotfake",
+    "pass",
+    "shot",
+    "shot",
+    "shot",
+    "pass",
+    "shotfake",
+    "pass",
+    "shot",
+    "shot"
+   ],
+   "overhead_10": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "pass",
+    "shotfake",
+    "pass",
+    "shot",
+    "shot"
+   ],
+   "overhead_11": [
+    "pass",
+    "shotfake",
+    "pass",
+    "pass",
+    "shotfake",
+    "pass",
+    "shotfake",
+    "pass",
+    "shotfake",
+    "shotfake"
+   ],
+   "overhead_12": [
+    "pass",
+    "pass",
+    "pass",
+    "shot",
+    "shot",
+    "pass",
+    "pass",
+    "pass",
+    "shot",
+    "pass"
+   ],
+   "overhead_13": [
+    "pass",
+    "shot",
+    "pass",
+    "pass",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "pass",
+    "pass"
+   ],
+   "overhead_14": [
+    "pass",
+    "shot",
+    "shotfake",
+    "pass",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "pass",
+    "pass"
+   ]
+  },
+  "전체 162개": {
+   "macro_f1": 0.807,
+   "acc": 0.793,
+   "fooled": 0.048,
+   "reverse": 0.063,
+   "f1": {
+    "dribble": 0.942,
+    "pass": 0.706,
+    "shot": 0.801,
+    "shotfake": 0.78
+   },
+   "cm_mean": [
+    [
+     26.5,
+     0.3,
+     0.5,
+     0.7
+    ],
+    [
+     0.8,
+     32.4,
+     4.4,
+     10.4
+    ],
+    [
+     0.2,
+     5.2,
+     30.2,
+     2.4
+    ],
+    [
+     0.7,
+     5.7,
+     2.3,
+     39.3
+    ]
+   ]
+  }
+ },
+ "손 최고 높이, 0.3보다 높이 머문 시간(초) 중앙값": {
+  "shot": [
+   0.7,
+   0.73
+  ],
+  "shotfake": [
+   0.33,
+   0.07
+  ],
+  "pass": [
+   0.03,
+   0.0
+  ],
+  "dribble": [
+   -0.6,
+   0.0
+  ],
+  "overhead": [
+   0.63,
+   0.7
+  ]
+ }
+}

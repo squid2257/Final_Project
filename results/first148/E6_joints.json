@@ -1,0 +1,2767 @@
+{
+ "name": "E6_joints",
+ "clips": 148,
+ "samples": 148,
+ "params": 26372,
+ "train_acc": 0.9725728772543883,
+ "acc": [
+  0.8054054054054054,
+  0.027329389751563096
+ ],
+ "macro_f1": [
+  0.8145075046982704,
+  0.025502069505510497
+ ],
+ "fooled": [
+  0.07083333333333333,
+  0.025000000000000005
+ ],
+ "reverse": [
+  0.11052631578947367,
+  0.06315789473684211
+ ],
+ "f1": {
+  "dribble": 0.9395007339198005,
+  "pass": 0.700409469521913,
+  "shot": 0.8709433397082688,
+  "shotfake": 0.7471764756430994
+ },
+ "fold_f1": [
+  0.879,
+  0.747,
+  0.886,
+  0.725
+ ],
+ "cm_seed42": [
+  [
+   25,
+   1,
+   1,
+   1
+  ],
+  [
+   0,
+   22,
+   1,
+   11
+  ],
+  [
+   0,
+   1,
+   35,
+   2
+  ],
+  [
+   1,
+   3,
+   5,
+   39
+  ]
+ ],
+ "cm_mean": [
+  [
+   25.6,
+   0.3,
+   1.4,
+   0.7
+  ],
+  [
+   0.4,
+   21.9,
+   0.7,
+   11.0
+  ],
+  [
+   0.0,
+   0.2,
+   33.6,
+   4.2
+  ],
+  [
+   0.5,
+   6.0,
+   3.4,
+   38.1
+  ]
+ ],
+ "each_f1": [
+  0.8236,
+  0.8357,
+  0.8022,
+  0.8306,
+  0.8067,
+  0.807,
+  0.8326,
+  0.7507,
+  0.8463,
+  0.8096
+ ],
+ "predictions": {
+  "shot_1": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_2": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_3": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_4": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_5": [
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake"
+  ],
+  "shot_6": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_7": [
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shotfake"
+  ],
+  "shot_8": [
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake"
+  ],
+  "shot_9": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_10": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_11": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_12": [
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake"
+  ],
+  "shot_13": [
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake"
+  ],
+  "shot_14": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_15": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_16": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_17": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_18": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_19": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shot",
+   "shotfake",
+   "shotfake"
+  ],
+  "shot_20": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_21": [
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_22": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_23": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_24": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_25": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_26": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_27": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_28": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_29": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_30": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_31": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_32": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_33": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_34": [
+   "pass",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shot_35": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_36": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot"
+  ],
+  "shot_37": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shot_38": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shotfake_1": [
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "shotfake_2": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_3": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_4": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "shotfake_5": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "shotfake_6": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_7": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_8": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_9": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_10": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "dribble",
+   "shotfake"
+  ],
+  "shotfake_11": [
+   "shot",
+   "pass",
+   "pass",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "pass",
+   "shot",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_12": [
+   "dribble",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "dribble",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_13": [
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_14": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_15": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_16": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake"
+  ],
+  "shotfake_17": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_18": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_19": [
+   "shotfake",
+   "dribble",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "dribble",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_20": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_21": [
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_22": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "shotfake_23": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "shotfake_24": [
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_25": [
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_26": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_27": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "shotfake_28": [
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_29": [
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_30": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_31": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_32": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_33": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_34": [
+   "shot",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_35": [
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_36": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "shotfake_37": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "shotfake_38": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "shotfake_39": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "shotfake_40": [
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_41": [
+   "shotfake",
+   "shot",
+   "shot",
+   "shot",
+   "pass",
+   "shot",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot"
+  ],
+  "shotfake_42": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_43": [
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "shotfake_44": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_45": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_46": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "shotfake_47": [
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "shotfake_48": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "pass_1": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_2": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_3": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_4": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_5": [
+   "shot",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_6": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_7": [
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "pass_8": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "pass_9": [
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_10": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "dribble",
+   "shotfake",
+   "shotfake",
+   "dribble",
+   "shotfake"
+  ],
+  "pass_11": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "pass_12": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "dribble",
+   "shotfake",
+   "shotfake",
+   "dribble",
+   "shotfake"
+  ],
+  "pass_13": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake"
+  ],
+  "pass_14": [
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_15": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass"
+  ],
+  "pass_16": [
+   "pass",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "pass_17": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_18": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_19": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_20": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_21": [
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_22": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "pass",
+   "shotfake"
+  ],
+  "pass_23": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "pass",
+   "shot",
+   "shotfake",
+   "shotfake"
+  ],
+  "pass_24": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shot",
+   "shot",
+   "shotfake",
+   "shotfake"
+  ],
+  "pass_25": [
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake",
+   "shot",
+   "shotfake",
+   "shotfake"
+  ],
+  "pass_26": [
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_27": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_28": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_29": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass"
+  ],
+  "pass_30": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass"
+  ],
+  "pass_31": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass"
+  ],
+  "pass_32": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass"
+  ],
+  "pass_33": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "pass"
+  ],
+  "pass_34": [
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "pass",
+   "shotfake",
+   "pass",
+   "shotfake",
+   "shotfake",
+   "pass"
+  ],
+  "dribble_1": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "pass",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_2": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_3": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_4": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "shot",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_5": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_6": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_7": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_8": [
+   "shotfake",
+   "shotfake",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_9": [
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot",
+   "shot"
+  ],
+  "dribble_10": [
+   "dribble",
+   "shotfake",
+   "dribble",
+   "dribble",
+   "dribble",
+   "shotfake",
+   "dribble",
+   "shotfake",
+   "shot",
+   "shotfake"
+  ],
+  "dribble_11": [
+   "pass",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "pass",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_12": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_13": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "shot",
+   "shot",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_14": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_15": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_16": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_17": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_18": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_19": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_20": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_21": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_22": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_23": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_24": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_25": [
+   "dribble",
+   "shotfake",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_26": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_27": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ],
+  "dribble_28": [
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble",
+   "dribble"
+  ]
+ },
+ "probs": {
+  "shot_1": [
+   0.002,
+   0.003,
+   0.959,
+   0.035
+  ],
+  "shot_2": [
+   0.004,
+   0.009,
+   0.936,
+   0.051
+  ],
+  "shot_3": [
+   0.002,
+   0.002,
+   0.992,
+   0.005
+  ],
+  "shot_4": [
+   0.001,
+   0.001,
+   0.995,
+   0.004
+  ],
+  "shot_5": [
+   0.007,
+   0.005,
+   0.564,
+   0.425
+  ],
+  "shot_6": [
+   0.002,
+   0.001,
+   0.983,
+   0.014
+  ],
+  "shot_7": [
+   0.01,
+   0.006,
+   0.692,
+   0.291
+  ],
+  "shot_8": [
+   0.014,
+   0.005,
+   0.6,
+   0.381
+  ],
+  "shot_9": [
+   0.002,
+   0.006,
+   0.913,
+   0.078
+  ],
+  "shot_10": [
+   0.004,
+   0.009,
+   0.945,
+   0.043
+  ],
+  "shot_11": [
+   0.008,
+   0.003,
+   0.888,
+   0.101
+  ],
+  "shot_12": [
+   0.002,
+   0.009,
+   0.282,
+   0.707
+  ],
+  "shot_13": [
+   0.045,
+   0.007,
+   0.163,
+   0.785
+  ],
+  "shot_14": [
+   0.0,
+   0.001,
+   0.998,
+   0.002
+  ],
+  "shot_15": [
+   0.0,
+   0.001,
+   0.993,
+   0.006
+  ],
+  "shot_16": [
+   0.0,
+   0.001,
+   0.995,
+   0.004
+  ],
+  "shot_17": [
+   0.0,
+   0.001,
+   0.996,
+   0.003
+  ],
+  "shot_18": [
+   0.001,
+   0.01,
+   0.961,
+   0.028
+  ],
+  "shot_19": [
+   0.003,
+   0.068,
+   0.6,
+   0.328
+  ],
+  "shot_20": [
+   0.001,
+   0.001,
+   0.985,
+   0.013
+  ],
+  "shot_21": [
+   0.002,
+   0.006,
+   0.832,
+   0.159
+  ],
+  "shot_22": [
+   0.001,
+   0.003,
+   0.974,
+   0.022
+  ],
+  "shot_23": [
+   0.002,
+   0.002,
+   0.96,
+   0.036
+  ],
+  "shot_24": [
+   0.001,
+   0.003,
+   0.967,
+   0.029
+  ],
+  "shot_25": [
+   0.001,
+   0.003,
+   0.962,
+   0.034
+  ],
+  "shot_26": [
+   0.001,
+   0.002,
+   0.975,
+   0.022
+  ],
+  "shot_27": [
+   0.001,
+   0.001,
+   0.994,
+   0.004
+  ],
+  "shot_28": [
+   0.001,
+   0.0,
+   0.997,
+   0.002
+  ],
+  "shot_29": [
+   0.001,
+   0.002,
+   0.989,
+   0.008
+  ],
+  "shot_30": [
+   0.001,
+   0.003,
+   0.99,
+   0.006
+  ],
+  "shot_31": [
+   0.002,
+   0.001,
+   0.987,
+   0.01
+  ],
+  "shot_32": [
+   0.001,
+   0.002,
+   0.981,
+   0.016
+  ],
+  "shot_33": [
+   0.001,
+   0.002,
+   0.982,
+   0.015
+  ],
+  "shot_34": [
+   0.003,
+   0.204,
+   0.158,
+   0.634
+  ],
+  "shot_35": [
+   0.001,
+   0.003,
+   0.966,
+   0.03
+  ],
+  "shot_36": [
+   0.002,
+   0.017,
+   0.791,
+   0.19
+  ],
+  "shot_37": [
+   0.001,
+   0.001,
+   0.982,
+   0.016
+  ],
+  "shot_38": [
+   0.001,
+   0.001,
+   0.985,
+   0.013
+  ],
+  "shotfake_1": [
+   0.051,
+   0.267,
+   0.003,
+   0.68
+  ],
+  "shotfake_2": [
+   0.001,
+   0.007,
+   0.0,
+   0.992
+  ],
+  "shotfake_3": [
+   0.002,
+   0.006,
+   0.0,
+   0.992
+  ],
+  "shotfake_4": [
+   0.01,
+   0.065,
+   0.001,
+   0.924
+  ],
+  "shotfake_5": [
+   0.051,
+   0.128,
+   0.001,
+   0.819
+  ],
+  "shotfake_6": [
+   0.003,
+   0.001,
+   0.0,
+   0.996
+  ],
+  "shotfake_7": [
+   0.006,
+   0.001,
+   0.001,
+   0.993
+  ],
+  "shotfake_8": [
+   0.002,
+   0.001,
+   0.0,
+   0.997
+  ],
+  "shotfake_9": [
+   0.008,
+   0.033,
+   0.083,
+   0.876
+  ],
+  "shotfake_10": [
+   0.117,
+   0.063,
+   0.003,
+   0.816
+  ],
+  "shotfake_11": [
+   0.034,
+   0.272,
+   0.276,
+   0.417
+  ],
+  "shotfake_12": [
+   0.166,
+   0.098,
+   0.067,
+   0.669
+  ],
+  "shotfake_13": [
+   0.017,
+   0.133,
+   0.212,
+   0.638
+  ],
+  "shotfake_14": [
+   0.005,
+   0.001,
+   0.001,
+   0.993
+  ],
+  "shotfake_15": [
+   0.003,
+   0.026,
+   0.02,
+   0.951
+  ],
+  "shotfake_16": [
+   0.003,
+   0.548,
+   0.003,
+   0.446
+  ],
+  "shotfake_17": [
+   0.019,
+   0.021,
+   0.002,
+   0.958
+  ],
+  "shotfake_18": [
+   0.002,
+   0.038,
+   0.001,
+   0.959
+  ],
+  "shotfake_19": [
+   0.236,
+   0.04,
+   0.003,
+   0.721
+  ],
+  "shotfake_20": [
+   0.006,
+   0.128,
+   0.005,
+   0.86
+  ],
+  "shotfake_21": [
+   0.071,
+   0.205,
+   0.018,
+   0.706
+  ],
+  "shotfake_22": [
+   0.002,
+   0.518,
+   0.011,
+   0.468
+  ],
+  "shotfake_23": [
+   0.002,
+   0.52,
+   0.003,
+   0.475
+  ],
+  "shotfake_24": [
+   0.003,
+   0.387,
+   0.024,
+   0.586
+  ],
+  "shotfake_25": [
+   0.002,
+   0.333,
+   0.047,
+   0.619
+  ],
+  "shotfake_26": [
+   0.017,
+   0.02,
+   0.0,
+   0.963
+  ],
+  "shotfake_27": [
+   0.014,
+   0.083,
+   0.001,
+   0.903
+  ],
+  "shotfake_28": [
+   0.002,
+   0.015,
+   0.434,
+   0.55
+  ],
+  "shotfake_29": [
+   0.009,
+   0.098,
+   0.001,
+   0.892
+  ],
+  "shotfake_30": [
+   0.004,
+   0.021,
+   0.001,
+   0.975
+  ],
+  "shotfake_31": [
+   0.013,
+   0.005,
+   0.0,
+   0.982
+  ],
+  "shotfake_32": [
+   0.002,
+   0.001,
+   0.002,
+   0.995
+  ],
+  "shotfake_33": [
+   0.001,
+   0.001,
+   0.001,
+   0.997
+  ],
+  "shotfake_34": [
+   0.007,
+   0.02,
+   0.301,
+   0.673
+  ],
+  "shotfake_35": [
+   0.008,
+   0.02,
+   0.224,
+   0.748
+  ],
+  "shotfake_36": [
+   0.008,
+   0.126,
+   0.001,
+   0.865
+  ],
+  "shotfake_37": [
+   0.008,
+   0.071,
+   0.001,
+   0.919
+  ],
+  "shotfake_38": [
+   0.012,
+   0.937,
+   0.004,
+   0.046
+  ],
+  "shotfake_39": [
+   0.008,
+   0.002,
+   0.88,
+   0.11
+  ],
+  "shotfake_40": [
+   0.004,
+   0.012,
+   0.416,
+   0.567
+  ],
+  "shotfake_41": [
+   0.004,
+   0.091,
+   0.693,
+   0.212
+  ],
+  "shotfake_42": [
+   0.003,
+   0.081,
+   0.093,
+   0.823
+  ],
+  "shotfake_43": [
+   0.002,
+   0.587,
+   0.013,
+   0.398
+  ],
+  "shotfake_44": [
+   0.021,
+   0.136,
+   0.003,
+   0.84
+  ],
+  "shotfake_45": [
+   0.005,
+   0.007,
+   0.0,
+   0.988
+  ],
+  "shotfake_46": [
+   0.008,
+   0.03,
+   0.0,
+   0.962
+  ],
+  "shotfake_47": [
+   0.019,
+   0.185,
+   0.001,
+   0.794
+  ],
+  "shotfake_48": [
+   0.002,
+   0.034,
+   0.001,
+   0.964
+  ],
+  "pass_1": [
+   0.012,
+   0.969,
+   0.008,
+   0.011
+  ],
+  "pass_2": [
+   0.018,
+   0.956,
+   0.004,
+   0.021
+  ],
+  "pass_3": [
+   0.001,
+   0.994,
+   0.001,
+   0.004
+  ],
+  "pass_4": [
+   0.001,
+   0.992,
+   0.001,
+   0.006
+  ],
+  "pass_5": [
+   0.006,
+   0.74,
+   0.104,
+   0.15
+  ],
+  "pass_6": [
+   0.01,
+   0.903,
+   0.037,
+   0.049
+  ],
+  "pass_7": [
+   0.005,
+   0.363,
+   0.002,
+   0.63
+  ],
+  "pass_8": [
+   0.003,
+   0.25,
+   0.085,
+   0.662
+  ],
+  "pass_9": [
+   0.006,
+   0.671,
+   0.007,
+   0.316
+  ],
+  "pass_10": [
+   0.156,
+   0.001,
+   0.001,
+   0.841
+  ],
+  "pass_11": [
+   0.004,
+   0.002,
+   0.0,
+   0.994
+  ],
+  "pass_12": [
+   0.219,
+   0.002,
+   0.003,
+   0.776
+  ],
+  "pass_13": [
+   0.046,
+   0.001,
+   0.001,
+   0.952
+  ],
+  "pass_14": [
+   0.002,
+   0.696,
+   0.032,
+   0.271
+  ],
+  "pass_15": [
+   0.003,
+   0.814,
+   0.006,
+   0.177
+  ],
+  "pass_16": [
+   0.003,
+   0.475,
+   0.002,
+   0.519
+  ],
+  "pass_17": [
+   0.005,
+   0.977,
+   0.004,
+   0.013
+  ],
+  "pass_18": [
+   0.004,
+   0.975,
+   0.005,
+   0.015
+  ],
+  "pass_19": [
+   0.005,
+   0.976,
+   0.005,
+   0.014
+  ],
+  "pass_20": [
+   0.006,
+   0.722,
+   0.007,
+   0.266
+  ],
+  "pass_21": [
+   0.02,
+   0.695,
+   0.003,
+   0.282
+  ],
+  "pass_22": [
+   0.014,
+   0.219,
+   0.061,
+   0.706
+  ],
+  "pass_23": [
+   0.016,
+   0.147,
+   0.112,
+   0.726
+  ],
+  "pass_24": [
+   0.044,
+   0.031,
+   0.222,
+   0.704
+  ],
+  "pass_25": [
+   0.029,
+   0.076,
+   0.173,
+   0.721
+  ],
+  "pass_26": [
+   0.002,
+   0.811,
+   0.001,
+   0.186
+  ],
+  "pass_27": [
+   0.001,
+   0.989,
+   0.001,
+   0.009
+  ],
+  "pass_28": [
+   0.001,
+   0.987,
+   0.001,
+   0.011
+  ],
+  "pass_29": [
+   0.002,
+   0.921,
+   0.024,
+   0.052
+  ],
+  "pass_30": [
+   0.001,
+   0.989,
+   0.001,
+   0.009
+  ],
+  "pass_31": [
+   0.002,
+   0.884,
+   0.004,
+   0.11
+  ],
+  "pass_32": [
+   0.002,
+   0.893,
+   0.003,
+   0.103
+  ],
+  "pass_33": [
+   0.011,
+   0.629,
+   0.005,
+   0.355
+  ],
+  "pass_34": [
+   0.005,
+   0.665,
+   0.002,
+   0.328
+  ],
+  "dribble_1": [
+   0.799,
+   0.133,
+   0.014,
+   0.055
+  ],
+  "dribble_2": [
+   0.99,
+   0.002,
+   0.002,
+   0.006
+  ],
+  "dribble_3": [
+   0.984,
+   0.003,
+   0.005,
+   0.008
+  ],
+  "dribble_4": [
+   0.845,
+   0.035,
+   0.065,
+   0.055
+  ],
+  "dribble_5": [
+   0.984,
+   0.002,
+   0.003,
+   0.011
+  ],
+  "dribble_6": [
+   0.861,
+   0.035,
+   0.045,
+   0.059
+  ],
+  "dribble_7": [
+   0.955,
+   0.004,
+   0.011,
+   0.029
+  ],
+  "dribble_8": [
+   0.838,
+   0.059,
+   0.003,
+   0.1
+  ],
+  "dribble_9": [
+   0.004,
+   0.001,
+   0.983,
+   0.012
+  ],
+  "dribble_10": [
+   0.433,
+   0.003,
+   0.1,
+   0.465
+  ],
+  "dribble_11": [
+   0.699,
+   0.235,
+   0.019,
+   0.047
+  ],
+  "dribble_12": [
+   0.929,
+   0.03,
+   0.012,
+   0.029
+  ],
+  "dribble_13": [
+   0.803,
+   0.001,
+   0.144,
+   0.053
+  ],
+  "dribble_14": [
+   0.977,
+   0.01,
+   0.001,
+   0.012
+  ],
+  "dribble_15": [
+   0.973,
+   0.011,
+   0.002,
+   0.015
+  ],
+  "dribble_16": [
+   0.994,
+   0.001,
+   0.001,
+   0.004
+  ],
+  "dribble_17": [
+   0.994,
+   0.001,
+   0.001,
+   0.004
+  ],
+  "dribble_18": [
+   0.989,
+   0.0,
+   0.001,
+   0.009
+  ],
+  "dribble_19": [
+   0.984,
+   0.0,
+   0.002,
+   0.013
+  ],
+  "dribble_20": [
+   0.978,
+   0.007,
+   0.001,
+   0.014
+  ],
+  "dribble_21": [
+   0.939,
+   0.011,
+   0.001,
+   0.049
+  ],
+  "dribble_22": [
+   0.972,
+   0.01,
+   0.001,
+   0.017
+  ],
+  "dribble_23": [
+   0.975,
+   0.009,
+   0.001,
+   0.015
+  ],
+  "dribble_24": [
+   0.977,
+   0.001,
+   0.002,
+   0.019
+  ],
+  "dribble_25": [
+   0.829,
+   0.006,
+   0.005,
+   0.16
+  ],
+  "dribble_26": [
+   0.978,
+   0.001,
+   0.002,
+   0.019
+  ],
+  "dribble_27": [
+   0.987,
+   0.0,
+   0.003,
+   0.01
+  ],
+  "dribble_28": [
+   0.972,
+   0.004,
+   0.005,
+   0.019
+  ]
+ }
+}

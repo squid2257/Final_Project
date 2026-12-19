@@ -1,0 +1,486 @@
+{
+ "mlp": {
+  "holdfake_t1": {
+   "pred": [
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake"
+   ],
+   "mean": [
+    0.0,
+    0.05999999865889549,
+    0.07999999821186066,
+    0.8600000143051147
+   ]
+  },
+  "overhead_t1": {
+   "pred": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shotfake",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "mean": [
+    0.0,
+    0.0,
+    0.7200000286102295,
+    0.2800000011920929
+   ]
+  },
+  "overhead_t2": {
+   "pred": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "mean": [
+    0.0,
+    0.0,
+    0.9290000200271606,
+    0.07100000232458115
+   ]
+  },
+  "overheadfake_t1": {
+   "pred": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "mean": [
+    0.0,
+    0.0010000000474974513,
+    0.9729999899864197,
+    0.027000000700354576
+   ]
+  },
+  "overheadfake_t2": {
+   "pred": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "mean": [
+    0.0,
+    0.0,
+    0.8980000019073486,
+    0.10199999809265137
+   ]
+  },
+  "overheadfake_t3": {
+   "pred": [
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake"
+   ],
+   "mean": [
+    0.0,
+    0.0010000000474974513,
+    0.45899999141693115,
+    0.5400000214576721
+   ]
+  },
+  "passfake_t1": {
+   "pred": [
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake"
+   ],
+   "mean": [
+    0.00800000037997961,
+    0.0010000000474974513,
+    0.019999999552965164,
+    0.9710000157356262
+   ]
+  },
+  "passfake_t2": {
+   "pred": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "mean": [
+    0.0,
+    0.9950000047683716,
+    0.0,
+    0.004999999888241291
+   ]
+  },
+  "passfake_t3": {
+   "pred": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "mean": [
+    0.0,
+    0.9629999995231628,
+    0.0,
+    0.03700000047683716
+   ]
+  },
+  "passfake_t4": {
+   "pred": [
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake"
+   ],
+   "mean": [
+    0.0020000000949949026,
+    0.009999999776482582,
+    0.0,
+    0.9869999885559082
+   ]
+  },
+  "passfake_t5": {
+   "pred": [
+    "shotfake",
+    "dribble",
+    "dribble",
+    "dribble",
+    "shotfake",
+    "shotfake",
+    "dribble",
+    "dribble",
+    "dribble",
+    "shotfake"
+   ],
+   "mean": [
+    0.5239999890327454,
+    0.017000000923871994,
+    0.0,
+    0.4580000042915344
+   ]
+  },
+  "passfake_t6": {
+   "pred": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "mean": [
+    0.012000000104308128,
+    0.8579999804496765,
+    0.0,
+    0.1289999932050705
+   ]
+  }
+ },
+ "lstm": {
+  "holdfake_t1": {
+   "pred": [
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake"
+   ],
+   "mean": [
+    0.0,
+    0.0010000000474974513,
+    0.0,
+    0.9980000257492065
+   ]
+  },
+  "overhead_t1": {
+   "pred": [
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot"
+   ],
+   "mean": [
+    0.0,
+    0.0010000000474974513,
+    0.9909999966621399,
+    0.00800000037997961
+   ]
+  },
+  "overhead_t2": {
+   "pred": [
+    "shotfake",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "shot",
+    "pass",
+    "shot",
+    "shot",
+    "pass"
+   ],
+   "mean": [
+    0.0,
+    0.1679999977350235,
+    0.7400000095367432,
+    0.09099999815225601
+   ]
+  },
+  "overheadfake_t1": {
+   "pred": [
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake"
+   ],
+   "mean": [
+    0.0010000000474974513,
+    0.03700000047683716,
+    0.06199999898672104,
+    0.8999999761581421
+   ]
+  },
+  "overheadfake_t2": {
+   "pred": [
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shotfake"
+   ],
+   "mean": [
+    0.0,
+    0.0010000000474974513,
+    0.29499998688697815,
+    0.7049999833106995
+   ]
+  },
+  "overheadfake_t3": {
+   "pred": [
+    "shotfake",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shot",
+    "shotfake",
+    "shotfake",
+    "shotfake"
+   ],
+   "mean": [
+    0.0,
+    0.0010000000474974513,
+    0.23399999737739563,
+    0.765999972820282
+   ]
+  },
+  "passfake_t1": {
+   "pred": [
+    "shotfake",
+    "pass",
+    "pass",
+    "pass",
+    "shotfake",
+    "pass",
+    "pass",
+    "shotfake",
+    "shotfake",
+    "pass"
+   ],
+   "mean": [
+    0.0010000000474974513,
+    0.5669999718666077,
+    0.0010000000474974513,
+    0.4320000112056732
+   ]
+  },
+  "passfake_t2": {
+   "pred": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "mean": [
+    0.0010000000474974513,
+    0.9919999837875366,
+    0.0010000000474974513,
+    0.007000000216066837
+   ]
+  },
+  "passfake_t3": {
+   "pred": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "mean": [
+    0.0010000000474974513,
+    0.9940000176429749,
+    0.0,
+    0.004999999888241291
+   ]
+  },
+  "passfake_t4": {
+   "pred": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "shotfake",
+    "pass",
+    "pass",
+    "dribble",
+    "pass",
+    "pass"
+   ],
+   "mean": [
+    0.09600000083446503,
+    0.800000011920929,
+    0.0,
+    0.10400000214576721
+   ]
+  },
+  "passfake_t5": {
+   "pred": [
+    "pass",
+    "pass",
+    "pass",
+    "dribble",
+    "dribble",
+    "dribble",
+    "dribble",
+    "dribble",
+    "dribble",
+    "pass"
+   ],
+   "mean": [
+    0.6000000238418579,
+    0.3970000147819519,
+    0.0010000000474974513,
+    0.003000000026077032
+   ]
+  },
+  "passfake_t6": {
+   "pred": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "mean": [
+    0.0010000000474974513,
+    0.9879999756813049,
+    0.0,
+    0.009999999776482582
+   ]
+  }
+ }
+}

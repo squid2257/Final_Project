@@ -1,0 +1,54 @@
+﻿clip_id,group,label,source,start_frame,end_frame,start,end,view,memo
+shot_t1,test,shot,test2.mp4,157,209,5.23,6.97,비스듬한 옆,점프슛
+shot_t2,test,shot,test2.mp4,514,546,17.13,18.2,비스듬한 옆,점프슛
+shot_t3,test,shot,test3.mp4,880,918,29.33,30.6,뒤,점프슛
+shot_t4,test,shot,test4.mp4,1091,1126,36.37,37.53,옆,점프슛
+shot_t5,test,shot,test4.mp4,1234,1267,41.13,42.23,옆,점프슛
+shot_t6,test,shot,test5.mp4,1024,1066,34.13,35.53,반대 옆,점프슛
+shot_t7,test,shot,test6.mp4,866,900,28.87,30.0,앞,점프슛
+shot_t8,test,shot,test6.mp4,986,1023,32.87,34.1,앞,점프슛
+shot_t9,test,shot,test7.mp4,357,396,11.9,13.2,옆,점프슛
+shot_t10,test,shot,test8.mp4,687,723,22.9,24.1,옆,점프슛
+shot_t11,test,shot,test9.mp4,136,175,4.53,5.83,반대 옆,점프슛
+shotfake_t1,test,shotfake,test2.mp4,376,418,12.53,13.93,비스듬한 옆,올렸다가 놓지 않고 내림
+shotfake_t2,test,shotfake,test2.mp4,466,493,15.53,16.43,비스듬한 옆,올렸다가 놓지 않고 내림
+shotfake_t3,test,shotfake,test2.mp4,492,516,16.4,17.2,비스듬한 옆,올렸다가 놓지 않고 내림
+shotfake_t4,test,shotfake,test3.mp4,602,635,20.07,21.17,뒤,올렸다가 놓지 않고 내림
+shotfake_t5,test,shotfake,test3.mp4,729,765,24.3,25.5,뒤,올렸다가 놓지 않고 내림
+shotfake_t6,test,shotfake,test4.mp4,851,893,28.37,29.77,옆,올렸다가 놓지 않고 내림
+shotfake_t7,test,shotfake,test4.mp4,965,1001,32.17,33.37,옆,올렸다가 놓지 않고 내림
+shotfake_t8,test,shotfake,test5.mp4,716,755,23.87,25.17,반대 옆,올렸다가 놓지 않고 내림
+shotfake_t9,test,shotfake,test5.mp4,879,917,29.3,30.57,반대 옆,올렸다가 놓지 않고 내림
+shotfake_t10,test,shotfake,test6.mp4,640,688,21.33,22.93,앞,올렸다가 놓지 않고 내림
+shotfake_t11,test,shotfake,test6.mp4,754,780,25.13,26.0,앞,올렸다가 놓지 않고 내림
+shotfake_t12,test,shotfake,test8.mp4,508,548,16.93,18.27,옆,올렸다가 놓지 않고 내림
+shotfake_t13,test,shotfake,test8.mp4,634,666,21.13,22.2,옆,올렸다가 놓지 않고 내림
+pass_t1,test,pass,test3.mp4,363,395,12.1,13.17,뒤,"체스트 패스, 공을 놓음"
+pass_t2,test,pass,test5.mp4,328,364,10.93,12.13,반대 옆,"체스트 패스, 공을 놓음"
+pass_t3,test,pass,test5.mp4,452,489,15.07,16.3,반대 옆,"체스트 패스, 공을 놓음"
+dribble_t1,test,dribble,test2.mp4,0,90,0.0,3.0,비스듬한 옆,최대 3초
+dribble_t2,test,dribble,test2.mp4,302,364,10.07,12.13,비스듬한 옆,최대 3초
+dribble_t3,test,dribble,test3.mp4,0,90,0.0,3.0,뒤,최대 3초
+dribble_t4,test,dribble,test3.mp4,90,180,3.0,6.0,뒤,최대 3초
+dribble_t5,test,dribble,test4.mp4,0,90,0.0,3.0,옆,최대 3초
+dribble_t6,test,dribble,test4.mp4,172,262,5.73,8.73,옆,최대 3초
+dribble_t7,test,dribble,test5.mp4,8,98,0.27,3.27,반대 옆,최대 3초
+dribble_t8,test,dribble,test5.mp4,98,188,3.27,6.27,반대 옆,최대 3초
+dribble_t9,test,dribble,test6.mp4,22,112,0.73,3.73,앞,최대 3초
+dribble_t10,test,dribble,test6.mp4,112,202,3.73,6.73,앞,최대 3초
+dribble_t11,test,dribble,test7.mp4,278,338,9.27,11.27,옆,최대 3초
+dribble_t12,test,dribble,test8.mp4,0,90,0.0,3.0,앞,최대 3초
+dribble_t13,test,dribble,test8.mp4,90,180,3.0,6.0,앞,최대 3초
+dribble_t14,test,dribble,test9.mp4,60,116,2.0,3.87,반대 옆,최대 3초
+passfake_t1,hard,passfake,test3.mp4,261,291,8.7,9.7,뒤,"패스하는 척, 공을 안 놓음"
+passfake_t2,hard,passfake,test4.mp4,446,480,14.87,16.0,옆,"패스하는 척, 공을 안 놓음"
+passfake_t3,hard,passfake,test4.mp4,576,608,19.2,20.27,옆,"패스하는 척, 공을 안 놓음"
+passfake_t4,hard,passfake,test6.mp4,364,398,12.13,13.27,앞,"패스하는 척, 공을 안 놓음"
+passfake_t5,hard,passfake,test6.mp4,436,462,14.53,15.4,앞,"패스하는 척, 공을 안 놓음"
+passfake_t6,hard,passfake,test7.mp4,239,265,7.97,8.83,옆,"패스하는 척, 공을 안 놓음"
+overhead_t1,hard,overhead,test3.mp4,461,495,15.37,16.5,뒤,"오버헤드 패스, 공을 놓음"
+overhead_t2,hard,overhead,test5.mp4,565,607,18.83,20.23,반대 옆,"오버헤드 패스, 공을 놓음"
+overheadfake_t1,hard,overheadfake,test4.mp4,670,712,22.33,23.73,옆,오버헤드 패스하는 척
+overheadfake_t2,hard,overheadfake,test6.mp4,490,532,16.33,17.73,앞,오버헤드 패스하는 척
+overheadfake_t3,hard,overheadfake,test7.mp4,130,176,4.33,5.87,옆,오버헤드 패스하는 척
+holdfake_t1,hard,holdfake,test9.mp4,0,50,0.0,1.67,반대 옆,"머리 위에서 멈춘 슛페이크, 앞부분이 잘림"

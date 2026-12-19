@@ -1,0 +1,12 @@
+*.mp4
+__pycache__/
+data/raw_videos/
+data/dataset/
+Test/
+.bkit/
+*.html
+*.md
+!README.md
+unity/
+scripts/p7_unity.py
+results/unity_pair.json
